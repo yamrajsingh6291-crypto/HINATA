@@ -1,4 +1,5 @@
 class Settings:
+    VERSION = "0.1.0"
     NAME = "HINATA"
     NICKNAME = "HINATA"
     OWNER_NICKNAME = "Dost"
