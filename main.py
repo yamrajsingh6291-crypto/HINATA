@@ -1,3 +1,4 @@
+from hinata.core.update_manager import UpdateManager
 from hinata.core.brain import HinataBrain
 from hinata.voice.speech import HinataVoice
 from hinata.core.emotion import EmotionDetector
@@ -7,6 +8,7 @@ import shutil
 brain = HinataBrain()
 voice = HinataVoice()
 emotion_detector = EmotionDetector()
+update_manager = UpdateManager()
 
 
 def speak_reply(message):
@@ -65,13 +67,18 @@ while True:
         print("\n===== HINATA MODE =====")
         print("1. Voice Mode")
         print("2. Text Mode")
-        print("3. Exit")
+        print("3. Update Center")
+        print("4. Exit")
 
         choice = input("\nChoose mode: ").strip()
 
-        if choice == "3":
+        if choice == "4":
             print("HINATA: Bye! Phir milenge.")
             break
+
+        if choice == "3":
+            update_manager.check_for_updates()
+            continue
 
         if choice == "1":
             message = voice_input()
