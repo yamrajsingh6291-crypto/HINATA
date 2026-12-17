@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.backup
+*.aac
+*.gguf
+data/
+hinata_backup/
+*backup*
+*_before_*
+*_old.py
+*.before_*
+.env
+*.token
